@@ -1,0 +1,396 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1C1C1C;
+    color: #fff;
+}
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container {
+    margin-left: auto;
+    /*margin-right: auto;
+    align-items: center;*/
+    
+} 
+
+.header_list{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.header .container{
+    display: flex;
+    /*justify-content: center;*/
+    align-items: center;
+    padding: 10px 0;
+    gap: 700px;
+}
+.header_list{
+    display: flex;
+    gap: 30px;
+}
+
+.header_text a{
+    opacity: 0.7;
+    color: black;
+    gap: 30px;
+    font-size: small;
+    display: flex;
+  
+}
+.header_text {
+    display: flex;
+    gap: 50px;
+}
+
+.image_nvidia {
+    width: 110px;
+    height: 22px;
+    padding-left: 300px;  
+}
+.container {
+    background-color: #fff;
+}
+.image_lypa {
+    width: 20px;
+}
+.image_globus {
+    width: 20px;
+}
+.header_emoji {
+    display: flex;
+    gap: 20px;
+}
+.image_profile {
+    width: 20px;
+}
+.welcome{
+    /*padding: 200px 0; */
+    padding-bottom: 200px;
+
+    background-image: url(geforce-rtx-5090-bm-xl770-d.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.div_text {
+    width: 555px;
+    font-size: 20px;
+    letter-spacing: 0.2em; /* расстояние между буквами */
+    font-weight: 0;        /* жирность текста */
+    margin: 0;
+    color: rgb(255, 255, 255);
+    margin-left: 300px;
+    margin-top: 300px;
+}
+.div_header2 {
+    color: #3f3b3b;
+    display: flex;
+    gap: 17px;
+    padding-left: 300px;
+    padding-top: 20px;
+    font-size: 15px;
+}
+.logo2 {
+    width: 100px;
+    height: 30px;
+    padding-right: 50px;
+}
+
+.change_color:hover{
+    color:rgb(72, 255, 0);
+}
+.header2 {
+    color: #3f3b3b;
+    display: flex;
+    gap: 17px;
+    font-size: 15px;
+    list-style: none;
+    opacity: 0.6;
+}
+.list1 {
+    justify-content: center;
+    display: flex;
+    padding-left: 150px;
+}
+.list {
+    padding-right: 100px;
+    padding-top: 50px;
+}
+.cards_list {
+    background-color: black;
+    padding-bottom: 100px;
+    
+}
+.btn1 {
+    background-color: rgb(96, 224, 36);
+    width: 200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    margin-left: 50px;
+    margin-bottom: 15px;
+}
+.btn1:hover{
+    opacity: 0.7;
+}
+
+.learn_more {
+    margin-left: 100px;
+    font-weight: bold;
+
+
+}
+.list2 {
+    justify-content: center;
+    display: flex;
+    padding-left: 150px;
+}
+.list3 {
+    padding-right: 100px;
+    padding-top: 50px;
+}
+.list4 {
+    justify-content: center;
+    display: flex;
+    padding-left: 123px;
+}
+.list5 {
+    padding-right: 100px;
+    padding-top: 50px;
+}
+.noyt {
+    background-image: url(geforce-50-series-laptop-max-q-bg-580-d.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-bottom: 300px;
+    overflow: hidden;
+}
+.div_noyt {
+    padding-left: 300px;
+    padding-top: 150px;
+}
+.btn3 {
+    background-color: rgb(96, 224, 36);
+    width: 130px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+.learn_more2 {
+    font-weight: bold;
+}
+.list6 {
+    justify-content: center;
+    display: flex;
+    padding-left: 150px;
+}
+/*.list {
+    padding-right: 100px;
+    padding-top: 50px;
+}*/
+.video_list {
+     background-color: black;
+    padding-bottom: 100px;
+}
+.list7 {
+    justify-content: center;
+    display: flex;
+    padding-left: 150px;
+}
+.list8 {
+    justify-content: center;
+    display: flex;
+    padding-left: 150px;
+}
+.btn2 {
+    background-color: rgb(96, 224, 36);
+    width: 200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    margin-left: 100px;
+    margin-bottom: 15px;
+}
+.btn2:hover{
+    opacity: 0.7;
+}
+.learn_more3 {
+    margin-left: 150px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+.slider {
+    width: 550px;
+    overflow: hidden;
+    position: relative;
+
+}
+.card_slider1 {
+    width: 500px;
+    height: 700px;
+    text-align: center;
+    background-color: rgb(245, 216, 172);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 0 10px;
+    background-image: url(geforce-gtx-30-series-graphic-cards-630x630-d-t.jpg);
+    
+}
+.card_slider2 {
+    width: 500px;
+    height: 700px;
+    text-align: center;
+    background-color: rgb(245, 216, 172);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 0 10px;
+    background-image: url(geforce-gtx-302-series-laptops-630x630-d-t.jpg);
+    
+}
+.img_card {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+.cards {
+    display: flex;
+    width: 1500px;
+    transition: transform 0.6s ease;
+}
+.slider_section {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.dots {
+    display: flex ;
+    margin-top: 50px;
+    justify-content: center;
+}
+.dots label {
+    width: 20px;
+    height: 20px;
+    background-color: rgb(253, 242, 229);
+    margin: 0 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    
+}
+input[type="radio"]{
+    display: none;
+}
+input#slide1:checked ~ .dots 
+label[for="slide1"],
+input#slide2:checked ~ .dots 
+label[for="slide2"] {
+    background-color: #5c5c5c;
+}
+#slide1:checked ~ .cards {
+    transform: translateX(0);
+}
+#slide2:checked ~ .cards {
+    transform: translateX(-560px);
+}
+.btn_slider {
+    background-color: rgb(96, 224, 36);
+    width: 200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    margin-left: 50px;
+    margin-bottom: 15px;
+}
+.btn_slider:hover{
+    opacity: 0.7;
+}
+.zagolovok_card_slider {
+    width: 300px;
+}
+.zagolovok_slider {
+    justify-content: center;
+    background-color: black;
+    align-items: center;
+    height: 50px;
+    padding-top: 50px;
+    padding-left: 650px;
+    padding-bottom: 100px;
+}
+.nadpis {
+    font-size: 10px;
+}
+.footer_nadpis {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: gray;
+}
+.footer1 {
+    display: block;
+}
+.footer1_list {
+    list-style: none;
+    color: rgb(96, 224, 36); ;
+}
+.footer1_nazv {
+    padding-bottom: 10px;
+}
+.footer {
+    display: flex;
+    background-color: black;
+    justify-content: center;
+    gap: 200px;
+}
+.footer1_list {
+    list-style: none;
+    color: rgb(96, 224, 36); 
+    margin-left: -40px;
+}
+.footer1_nazv {
+    padding-bottom: 10px;
+}
+.footer2 {
+    background-color: white;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+.footer_img {
+    width: 100px;
+    margin-left: 200px;
+}
+.footer_konets {
+    color: gray;
+    font-size: small;
+    margin-left: 200px;
+    width: 600px;
+    margin-bottom: -30px;
+}
